@@ -1,0 +1,2 @@
+Feature 1: Student Registration Module
+Allows new students to register.
