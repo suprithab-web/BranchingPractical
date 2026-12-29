@@ -4,3 +4,6 @@ It stores student details.
 It maintains attendance records.
 It generates student reports.
 It helps college administration.
+The system provides login facilities.
+It allows students to update profiles.
+It maintains examination details.
