@@ -1,0 +1,6 @@
+Student Management System
+This project manages student records.
+It stores student details.
+It maintains attendance records.
+It generates student reports.
+It helps college administration.
